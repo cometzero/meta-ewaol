@@ -1,0 +1,59 @@
+<!--
+SPDX-FileCopyrightText: <text>Copyright 2024 Arm Limited and/or its
+affiliates <open-source-office@arm.com></text>
+
+SPDX-License-Identifier: MIT
+-->
+
+# Edge Workload Abstraction and Orchestration Layer
+
+The Edge Workload Abstraction and Orchestration Layer (EWAOL) project provides
+users with a standards-based framework using containers for the deployment and
+orchestration of applications on edge platforms. EWAOL is provided as the
+meta-ewaol repository, which includes metadata for building EWAOL distribution
+images via the Yocto Project.
+
+It extends the Cassini distribution from [meta-cassini][1].
+
+## How to build
+
+This repository provides a configuration file to build an image using the EWAOL
+distribution using [Kas][2]. The distribution Kas file must be paired with a BSP
+layer for the ``MACHINE`` you want to target. The example below shows a Kas file
+to build EWAOL for a BSP:
+
+```yaml
+header:
+  version: 16
+  includes:
+    - repo: my-bsp-layer
+      file: kas/my-machine.yml
+    - repo: meta-ewaol
+      file: kas/ewaol.yml
+
+defaults:
+  repos:
+    branch: scarthgap
+
+repos:
+  meta-ewaol:
+    url: https://gitlab.com/soafee/ewaol/meta-ewaol
+    path: layers/meta-ewaol
+
+  # The default configuration of Cassini requires meta-arm
+  meta-arm:
+    url: https://git.yoctoproject.org/meta-arm
+    path: layers/meta-arm
+    layers:
+      meta-arm:
+      meta-arm-toolchain:
+
+  my-bsp-layer:
+    url: https://url-to-my-machine-bsp/
+    path: layers/my-bsp-layer
+
+machine: my-machine
+```
+
+[1]: https://cassini.readthedocs.io/en/latest/
+[2]: https://kas.readthedocs.io/en/latest/
