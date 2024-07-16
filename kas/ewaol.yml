@@ -1,0 +1,25 @@
+#
+# SPDX-FileCopyrightText: <text>Copyright 2024 Arm Limited and/or its
+# affiliates <open-source-office@arm.com></text>
+#
+# SPDX-License-Identifier: MIT
+
+---
+header:
+  version: 16
+  includes:
+    - repo: meta-cassini
+      file: kas/cassini.yml
+
+defaults:
+  repos:
+    branch: scarthgap
+
+repos:
+  meta-ewaol:
+
+  meta-cassini:
+    url: https://gitlab.com/Linaro/cassini/meta-cassini
+    path: layers/meta-cassini
+
+distro: ewaol
