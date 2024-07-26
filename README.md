@@ -18,16 +18,14 @@ It extends the Cassini distribution from [meta-cassini][1].
 ## How to build
 
 This repository provides a configuration file to build an image using the EWAOL
-distribution using [Kas][2]. The distribution Kas file must be paired with a BSP
-layer for the ``MACHINE`` you want to target. The example below shows a Kas file
-to build EWAOL for a BSP:
+distribution using [kas][2]. The distribution kas file must be paired with a BSP
+layer for the ``MACHINE`` you want to target. The example below shows a kas file
+to build EWAOL for qemuarm64-secureboot machine from [meta-arm][3] layer:
 
 ```yaml
 header:
   version: 16
   includes:
-    - repo: my-bsp-layer
-      file: kas/my-machine.yml
     - repo: meta-ewaol
       file: kas/ewaol.yml
 
@@ -48,12 +46,10 @@ repos:
       meta-arm:
       meta-arm-toolchain:
 
-  my-bsp-layer:
-    url: https://url-to-my-machine-bsp/
-    path: layers/my-bsp-layer
-
-machine: my-machine
+# The machine is defined in meta-arm layer
+machine: qemuarm64-secureboot
 ```
 
 [1]: https://cassini.readthedocs.io/en/latest/
 [2]: https://kas.readthedocs.io/en/latest/
+[3]: https://git.yoctoproject.org/meta-arm/tree/meta-arm/conf/machine/qemuarm64-secureboot.conf
