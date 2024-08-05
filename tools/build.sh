@@ -11,7 +11,7 @@ KAS_BRANCH="${KAS_BRANCH:-scarthgap}"
 
 set -ex
 
-[ ! -d "kas" ] && ${GIT} clone --branch "${KAS_BRANCH}" --depth 1 "${KAS_CFG}"
+[ ! -d "kas" ] && ${GIT} clone --branch "${KAS_BRANCH}" --depth 1 "${KAS_URL}"
 
 export DL_DIR="${DL_DIR:-${HOME}/yocto_cache/download}"
 export SSTATE_DIR="${SSTATE_DIR:-${HOME}/yocto_cache/sstate}"
