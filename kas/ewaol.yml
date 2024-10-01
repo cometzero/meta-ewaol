@@ -23,4 +23,10 @@ repos:
     path: layers/meta-cassini
     commit: bef1d728c6db464ff89828afae5b51e648058f35 #v2.0.0
 
+  meta-bluechi:
+    url: https://github.com/eclipse-bluechi/bluechi-on-yocto.git
+    path: layers/meta-bluechi
+    layers:
+      meta-bluechi:
+
 distro: ewaol
