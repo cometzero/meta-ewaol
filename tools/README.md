@@ -10,14 +10,14 @@ SPDX-License-Identifier: MIT
 This example script builds an image using the EWAOL distribution with [kas][1].
 
 ```shell
-curl -sSL https://gitlab.com/soafee/ewaol/meta-ewaol/-/raw/scarthgap/tools/build.sh | sh
+curl -sSL https://gitlab.com/soafee/ewaol/meta-ewaol/-/raw/styhead/tools/build.sh | sh
 ```
 
 Environment variables ``DL_DIR`` or ``SSTATE_DIR`` can be passed to override the
 default values.
 
 ```shell
-curl -sSL https://gitlab.com/soafee/ewaol/meta-ewaol/-/raw/scarthgap/tools/build.sh | SSTATE_DIR=/path/to/sstate-cache sh
+curl -sSL https://gitlab.com/soafee/ewaol/meta-ewaol/-/raw/styhead/tools/build.sh | SSTATE_DIR=/path/to/sstate-cache sh
 ```
 
 ## How to run

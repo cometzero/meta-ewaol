@@ -7,7 +7,7 @@ GIT=$(which git) || { echo "E: You must have git" && exit 1; }
 KAS=$(which kas) || { echo "E: You must have kas" && exit 1; }
 
 KAS_URL="${KAS_URL:-https://gitlab.com/Linaro/genesis/kas.git}"
-KAS_BRANCH="${KAS_BRANCH:-scarthgap}"
+KAS_BRANCH="${KAS_BRANCH:-styhead}"
 
 set -ex
 
