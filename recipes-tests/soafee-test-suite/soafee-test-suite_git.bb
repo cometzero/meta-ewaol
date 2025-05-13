@@ -29,4 +29,5 @@ RDEPENDS:${PN} += "\
     ${VIRTUAL-RUNTIME_container_engine} \
     bats \
     gawk \
+    iproute2-ip \
 "
