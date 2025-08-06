@@ -33,7 +33,7 @@ header:
 
 defaults:
   repos:
-    branch: styhead
+    branch: walnascar
 
 repos:
   meta-ewaol:
@@ -57,4 +57,4 @@ Such kas configuration files can be found under the [Genesis project][4].
 [1]: https://cassini.readthedocs.io/en/latest/
 [2]: https://kas.readthedocs.io/en/latest/
 [3]: https://git.yoctoproject.org/meta-arm/tree/meta-arm/conf/machine/qemuarm64-secureboot.conf
-[4]: https://gitlab.com/Linaro/genesis/kas/-/raw/styhead/qemuarm64-secureboot.yml
+[4]: https://gitlab.com/Linaro/genesis/kas/-/raw/walnascar/qemuarm64-secureboot.yml

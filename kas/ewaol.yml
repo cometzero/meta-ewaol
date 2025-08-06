@@ -11,10 +11,10 @@ header:
     - repo: meta-cassini
       file: kas/cassini.yml
 
-# Comment defaults: branch "styhead" doesn't exist in repository "meta-security" yet.
+# Comment defaults: branch "walnascar" doesn't exist in repository "meta-security" yet.
 #defaults:
 #  repos:
-#    branch: styhead
+#    branch: walnascar
 
 repos:
   meta-ewaol:
@@ -22,12 +22,12 @@ repos:
   meta-cassini:
     url: https://gitlab.com/Linaro/cassini/meta-cassini
     path: layers/meta-cassini
-    branch: styhead
+    branch: walnascar
 
   meta-bluechi:
     url: https://github.com/eclipse-bluechi/bluechi-on-yocto.git
     path: layers/meta-bluechi
-    branch: styhead
+    branch: walnascar
     layers:
       meta-bluechi:
 
