@@ -7,7 +7,7 @@
 VIRTUAL-RUNTIME_container_engine:${BASE_DISTRO} = "podman"
 
 # add the necessary distro features 
-DISTRO_FEATURES:append:${BASE_DISTRO} = " systemd overlayfs"
+DISTRO_FEATURES:append:${BASE_DISTRO} = " overlayfs"
 
 # required overlayfs config
 OVERLAYFS_MOUNT_POINT[data] = "/var/lib/containers/storage/overlay"
